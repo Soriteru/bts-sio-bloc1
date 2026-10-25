@@ -58,7 +58,7 @@ Ce document assure la traçabilité de ma montée en compétences sur le **Bloc 
 - [ ] ~~**S14 - Gestion de projet :** planification prédictive (cycle en V, Gantt) et démarches agiles (Scrum, Kanban).~~
   *Preuve / Contexte :* `Realisations/KetaYaso_PrestaShop/` - cahier des charges et charte graphique (cadrage). Partiel.
 - [ ] ~~**S15 - Outils de suivi de projet :** gestion de tickets, tableaux de bord, calcul des charges, indicateurs d'avancement.~~
-  *Preuve / Contexte :* ⚠️ **Le trou à combler** : ni Kanban ni Gantt ni compte rendu des points d'équipe pour KetaYaso.
+  *Preuve / Contexte :* ni Kanban ni Gantt ni compte rendu des points d'équipe. KetaYaso étant terminé et non poursuivi, ce suivi (S15) sera produit sur un projet de 2e année.
 
 ---
 

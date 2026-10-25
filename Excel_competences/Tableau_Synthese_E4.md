@@ -26,7 +26,7 @@ Ce tableau reproduit le format du fichier Excel officiel de l'épreuve E4. Il se
 
 ## Les points à renforcer
 
-**B1.4 - mode projet (KetaYaso).** Le cadrage est documenté (cahier des charges, charte graphique), le suivi ne l'est pas. Le tableau de suivi (Kanban ou Gantt) et les comptes rendus de points d'équipe sont prévus sur un **projet de 2e année** plutôt que sur KetaYaso. En l'état, KetaYaso porte surtout B1.3.
+**B1.4 - mode projet.** Sur KetaYaso (projet terminé et non poursuivi), seul le cadrage est documenté (cahier des charges, charte graphique), pas le suivi. Le tableau de suivi (Kanban ou Gantt) et les comptes rendus de points d'équipe seront produits sur un **nouveau projet de 2e année**. En l'état, KetaYaso porte surtout B1.3.
 
 **B1.5 - mise à disposition d'un service.** Désormais appuyée par le stage (mise à disposition de postes virtualisés, serveur LAMP, partage réseau sécurisé). Le déploiement du portfolio sur Vercel viendra la compléter.
 
@@ -36,7 +36,7 @@ Ce tableau reproduit le format du fichier Excel officiel de l'épreuve E4. Il se
 
 | Compétence | Réalisation | Ce qu'il manque |
 |---|---|---|
-| B1.4 | 3. KetaYaso (reporté en 2e année) | Kanban ou Gantt et comptes rendus de points d'équipe, prévus sur un projet de 2e année |
+| B1.4 | Projet de 2e année (à venir) | Kanban ou Gantt et comptes rendus de points d'équipe (KetaYaso terminé, non poursuivi) |
 | B2.1 | 3. KetaYaso / 4. Stage | Préciser la part de conception et de paramétrage réalisée personnellement |
 | B3.1 / B3.3 / B3.4 | 4. Stage | Approfondir la sécurité et la protection des données (en partie en observation) |
 | B3.2 | 1. Nexus Digital | Formaliser le volet e-réputation / identité en ligne |

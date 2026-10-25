@@ -29,17 +29,17 @@
 - **Actions menées individuellement :** [À compléter : quelles catégories, déclinaisons, pages SEO tu as prises en charge].
 
 ## 5. LIVRABLES ET PREUVES ASSOCIÉES
-- Cahier des charges KetaYaso - PDF
-- Charte graphique KetaYaso - PDF
-- À produire : traces de suivi de projet (Kanban/Gantt, comptes rendus d'équipe)
+- Cahier des charges KetaYaso - PDF (publié sur le portfolio)
+- Charte graphique KetaYaso - PDF (publié sur le portfolio)
+- Boutique PrestaShop réalisée en groupe (projet terminé)
 - (Détail dans `Preuves/Preuves_global.md`)
 
 ## 6. COMPÉTENCES SLAM MOBILISÉES
 - [ ] **B1.3 - Développer la présence en ligne :** mise en place d'une boutique e-commerce et de son référencement.
-- [ ] **B1.4 - Travailler en mode projet :** projet d'équipe à partir d'un cahier des charges. *Partielle : le cadrage est documenté, le suivi reste à prouver (S15).*
+- [ ] **B1.4 - Travailler en mode projet :** projet d'équipe à partir d'un cahier des charges. *Partielle : seul le cadrage est documenté. Le projet étant terminé et non poursuivi, le suivi de projet complet (S15) sera couvert par un projet de 2e année.*
 - [ ] **B2.3 - Gérer les données :** catalogue et déclinaisons de produits (base MySQL).
 
 ## 7. BILAN RÉFLEXIF
 - **Points forts :** travail en équipe sur un projet e-commerce réaliste.
-- **Axes d'amélioration :** formaliser le suivi de projet (tableau d'avancement, comptes rendus) pour consolider B1.4 ; préciser la répartition des rôles.
+- **Axes d'amélioration :** préciser la répartition des rôles au sein du groupe. Le suivi de projet (tableau d'avancement, comptes rendus) qui consoliderait B1.4 sera traité sur un projet de 2e année, KetaYaso étant terminé.
 - **Acquis :** prise en main d'un CMS e-commerce et de la gestion d'un catalogue.
