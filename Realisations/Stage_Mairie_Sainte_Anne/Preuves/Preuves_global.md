@@ -2,8 +2,9 @@
 
 | # | Preuve | Format | Compétences | État |
 |---|---|---|---|---|
-| 1 | Journal de stage (jour par jour) | Portfolio | à préciser | ✅ rédigé (en ligne) |
-| 2 | Rapport de stage | PDF | à préciser | ⚠️ à ajouter |
-| 3 | Captures / procédures (anonymisées) | PNG | à préciser | ⚠️ à ajouter |
+| 1 | Rapport de stage | PDF | B1.1, B1.2, B1.5 | ✅ produit (en ligne sur le portfolio) |
+| 2 | Journal de stage (jour par jour) | Portfolio | B1.1, B1.2, B1.5 | ✅ rédigé (en ligne) |
+| 3 | Présentation professionnelle (4 fiches E4) | Portfolio | B1.1, B1.2, B1.5 | ✅ publiée (onglet « Professionnelle ») |
+| 4 | Captures / procédures (anonymisées) | PNG | - | ⚠️ optionnel, à ajouter si besoin |
 
-> À faire : reprendre le journal de stage pour en extraire, semaine par semaine, les missions, l'environnement technique et des preuves concrètes (captures avec masquage des données sensibles), puis renseigner les compétences mobilisées.
+> Le rapport de stage sert de preuve principale et consultable pour l'ensemble des interventions (virtualisation, support, inventaire GLPI, serveur LAMP, partage réseau, réseau et administration système). Les captures restent optionnelles et doivent masquer les données sensibles. Les cases ne sont validées qu'avec le professeur.

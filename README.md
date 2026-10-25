@@ -20,8 +20,8 @@ Mon portfolio en ligne : **<!-- URL du portfolio à renseigner après le déploi
 | --- | --- | --- |
 | [Nexus Digital - site vitrine](Realisations/Nexus_Digital/) | **B1.3**, B2.1, B2.3 | ✅ comptes rendus PDF (en ligne) |
 | [Parc & tickets GLPI](Realisations/Gestion_Parc_GLPI/) | **B1.1**, **B1.2** | ✅ 4 comptes rendus PDF |
-| [KetaYaso / PrestaShop (groupe)](Realisations/KetaYaso_PrestaShop/) | **B1.3**, B1.4 *partielle*, B2.3 | ⚠️ cahier des charges + charte ; suivi à produire |
-| [Stage - Mairie de Sainte-Anne](Realisations/Stage_Mairie_Sainte_Anne/) | *à préciser (voir fiche)* | ⚠️ journal de stage à transformer en preuves |
+| [KetaYaso / PrestaShop (groupe)](Realisations/KetaYaso_PrestaShop/) | **B1.3**, B1.4 *partielle*, B2.3 | ⚠️ cahier des charges + charte, suivi prévu en 2e année |
+| [Stage - Mairie de Sainte-Anne](Realisations/Stage_Mairie_Sainte_Anne/) | **B1.1**, **B1.2**, **B1.5** | ✅ rapport de stage (en ligne) + fiche + journal |
 | [Veille - IA & conduite autonome](Realisations/Veille_IA_Conduite_Autonome/) | **B1.6** | ✅ entrées publiées + archive PDF |
 
 > Les ✅ renvoient à des documents réellement produits et consultables. Les ⚠️ disent ce qui manque encore. Ce dépôt ne sert à rien s'il enjolive : les cases ne sont validées qu'avec le professeur.
@@ -43,11 +43,12 @@ Mon portfolio en ligne : **<!-- URL du portfolio à renseigner après le déploi
 
 ## À produire / confirmer avant la soutenance
 
-1. **Compléter la fiche du stage** (Mairie de Sainte-Anne) à partir de mon journal de stage : missions, environnement technique, preuves par semaine, compétences réellement mobilisées.
-2. **Suivi de projet KetaYaso** (B1.4) : ajouter un Kanban ou Gantt, les comptes rendus des points d'équipe et la composition du groupe. Sans ces traces, KetaYaso ne porte que B1.3.
-3. **Reformater 2-3 tickets GLPI** en symptôme → diagnostic → résolution → documentation (renforce B1.2).
-4. **B1.5 (mise à disposition d'un service)** : identifier une preuve nette (déploiement, recette, mise en production) - le déploiement du portfolio sur Vercel peut servir.
-5. **Renseigner l'URL du portfolio** une fois déployé, et vérifier que chaque preuve PDF est bien accessible en ligne.
+1. ~~**Compléter la fiche du stage** (Mairie de Sainte-Anne).~~ **Fait** : fiche et rapport de stage produits et en ligne (voir `Realisations/Stage_Mairie_Sainte_Anne/`).
+2. ~~**B1.5 (mise à disposition d'un service)** : identifier une preuve nette.~~ **Fait** : appuyée par le stage (postes virtualisés, serveur LAMP, partage réseau sécurisé).
+3. **B1.4 (travailler en mode projet)** : ajouter un Kanban ou Gantt et des comptes rendus de points d'équipe. Prévu sur un **projet de 2e année** plutôt que sur KetaYaso.
+4. **Reformater 2-3 tickets GLPI** en symptôme → diagnostic → résolution → documentation (renforce B1.2).
+5. **Déployer le portfolio (Vercel), renseigner l'URL** et vérifier que chaque preuve PDF est accessible en ligne. *(Prévu plus tard.)*
+6. **Blocs 2 et 3** : approfondir avec la 2e année, notamment la cybersécurité.
 
 ---
 

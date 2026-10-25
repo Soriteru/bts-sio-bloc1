@@ -17,7 +17,7 @@ Ce document assure la traçabilité de ma montée en compétences sur le **Bloc 
 - [ ] ~~**S1 - Patrimoine et système informatique :** recensement des actifs (CMDB), composants matériels et logiciels, outils de gestion de parc.~~
   *Preuve / Contexte :* `Realisations/Gestion_Parc_GLPI/` - inventaire manuel puis automatisé du parc. **Vérifié.**
 - [ ] ~~**S2 - Systèmes d'exploitation et gestion des habilitations :** comptes utilisateurs, droits d'accès, groupes, politiques d'authentification.~~
-  *Preuve / Contexte :* ⚠️ À préciser (stage Mairie de Sainte-Anne ?).
+  *Preuve / Contexte :* `Realisations/Stage_Mairie_Sainte_Anne/` - création de comptes, groupes du domaine Windows et permissions NTFS, appuyé par le rapport de stage. **Vérifié.**
 - [ ] ~~**S3 - Disponibilité et continuité d'activité :** enjeux, plans de continuité (PCA) et de reprise (PRA).~~
   *Preuve / Contexte :* ⚠️ Rien à ce jour.
 - [ ] ~~**S4 - Sauvegardes et restaurations :** typologies, supports, stratégies et tests de restauration.~~
@@ -32,13 +32,13 @@ Ce document assure la traçabilité de ma montée en compétences sur le **Bloc 
 - [ ] ~~**S6 - Gestion des incidents et assistance (Helpdesk) :** outils de ticketing, cycle de traitement, référentiels (ITIL), bases de connaissances.~~
   *Preuve / Contexte :* `Realisations/Gestion_Parc_GLPI/` - traitement des tickets. **Vérifié.**
 - [ ] ~~**S7 - Diagnostic et résolution :** analyse causale, recherche de causes racines, tests.~~
-  *Preuve / Contexte :* Même source. ⚠️ À reformater en symptôme → diagnostic → résolution → documentation.
+  *Preuve / Contexte :* `Realisations/Gestion_Parc_GLPI/` et `Realisations/Stage_Mairie_Sainte_Anne/` - diagnostics d'incidents réseau et support (rapport de stage). **Vérifié.** Reformater 2-3 tickets GLPI en symptôme → diagnostic → résolution → documentation renforcerait encore.
 - [ ] ~~**S8 - Fondamentaux des réseaux :** modèles OSI/TCP-IP, adressage IP, sous-réseaux, routage, DNS.~~
-  *Preuve / Contexte :* ⚠️ À préciser (stage ?).
+  *Preuve / Contexte :* `Realisations/Stage_Mairie_Sainte_Anne/` - VLAN, brassage, DNS et tests de connectivité (ping), appuyé par le rapport de stage (en partie en observation). **Vérifié.**
 - [ ] ~~**S9 - Systèmes et virtualisation :** systèmes clients/serveurs (Linux, Windows Server), principes de la virtualisation.~~
-  *Preuve / Contexte :* Linux et Windows Server étudiés. ⚠️ Preuve à préciser (stage ?).
+  *Preuve / Contexte :* `Realisations/Stage_Mairie_Sainte_Anne/` - virtualisation Proxmox, VM Windows 11 et Linux Mint en dual-boot, contrôleur de domaine Windows Server (rapport de stage). **Vérifié.**
 - [ ] ~~**S10 - Développement et automatisation système :** algorithmique, scripts d'administration (Bash, PowerShell).~~
-  *Preuve / Contexte :* ⚠️ À préciser.
+  *Preuve / Contexte :* `Realisations/Stage_Mairie_Sainte_Anne/` - commandes système Linux (apt, su/sudo) et usage d'un script batch de déploiement (observé). Partiel.
 - [ ] ~~**S11 - Niveaux de service (SLA) :** ententes de service, indicateurs GTR/GTI, obligations de moyens et de résultats.~~
   *Preuve / Contexte :* ⚠️ Rien à ce jour.
 
@@ -65,16 +65,16 @@ Ce document assure la traçabilité de ma montée en compétences sur le **Bloc 
 ### Activité 1.5 : Mettre à disposition des utilisateurs un service informatique
 
 - [ ] ~~**S16 - Architecture et déploiement de services :** composants d'un service, protocoles associés, paquetage et déploiement.~~
-  *Preuve / Contexte :* Déploiement du portfolio (site statique sur Vercel). ⚠️ Preuve à formaliser.
+  *Preuve / Contexte :* `Realisations/Stage_Mairie_Sainte_Anne/` - mise à disposition de postes virtualisés, d'un serveur LAMP et d'un partage réseau sécurisé (rapport de stage). **Vérifié.** Le déploiement du portfolio sur Vercel viendra compléter.
 - [ ] ~~**S17 - Validation et recette :** jeux d'essais, tests d'acceptation, procès-verbal de recette.~~
-  *Preuve / Contexte :* ⚠️ À préciser.
+  *Preuve / Contexte :* `Realisations/Stage_Mairie_Sainte_Anne/` - validations par tests lors des mises à disposition (ping, accès réseau, `php -v`, page Apache par défaut). Partiel.
 
 ---
 
 ### Activité 1.6 : Organiser son développement professionnel
 
 - [ ] ~~**S18 - Veille et développement de carrière :** méthodes de veille, outils de curation et flux, identité numérique professionnelle, valorisation de profil (CV, réseaux).~~
-  *Preuve / Contexte :* `Realisations/Veille_IA_Conduite_Autonome/` - veille structurée (IA et conduite autonome) avec entrées publiées chaque semaine et archive PDF ; portfolio, CV et profils LinkedIn/GitHub tenus à jour. **Vérifié.**
+  *Preuve / Contexte :* `Realisations/Veille_IA_Conduite_Autonome/` - veille structurée (IA et conduite autonome) avec entrées publiées chaque semaine et archive PDF. Le portfolio, le CV et les profils LinkedIn/GitHub sont tenus à jour. **Vérifié.**
 
 ---
 
