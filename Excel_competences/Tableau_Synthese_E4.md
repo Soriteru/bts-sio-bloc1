@@ -28,7 +28,7 @@ Ce tableau reproduit le format du fichier Excel officiel de l'épreuve E4. Il se
 
 **B1.4 - mode projet.** Sur KetaYaso (projet terminé et non poursuivi), seul le cadrage est documenté (cahier des charges, charte graphique), pas le suivi. Le tableau de suivi (Kanban ou Gantt) et les comptes rendus de points d'équipe seront produits sur un **nouveau projet de 2e année**. En l'état, KetaYaso porte surtout B1.3.
 
-**B1.5 - mise à disposition d'un service.** Désormais appuyée par le stage (mise à disposition de postes virtualisés, serveur LAMP, partage réseau sécurisé). Le déploiement du portfolio sur Vercel viendra la compléter.
+**B1.5 - mise à disposition d'un service.** Désormais appuyée par le stage (mise à disposition de postes virtualisés, serveur LAMP, partage réseau sécurisé) et complétée par le déploiement du portfolio en ligne sur Vercel (https://sohan-blemand.vercel.app).
 
 **Blocs 2 et 3.** Le stage apporte une première couverture (maintenance corrective, sécurité des accès, disponibilité), encore en partie en observation. À approfondir avec la 2e année, notamment la cybersécurité.
 

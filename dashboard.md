@@ -65,7 +65,7 @@ Ce document assure la traçabilité de ma montée en compétences sur le **Bloc 
 ### Activité 1.5 : Mettre à disposition des utilisateurs un service informatique
 
 - [ ] ~~**S16 - Architecture et déploiement de services :** composants d'un service, protocoles associés, paquetage et déploiement.~~
-  *Preuve / Contexte :* `Realisations/Stage_Mairie_Sainte_Anne/` - mise à disposition de postes virtualisés, d'un serveur LAMP et d'un partage réseau sécurisé (rapport de stage). **Vérifié.** Le déploiement du portfolio sur Vercel viendra compléter.
+  *Preuve / Contexte :* `Realisations/Stage_Mairie_Sainte_Anne/` - mise à disposition de postes virtualisés, d'un serveur LAMP et d'un partage réseau sécurisé (rapport de stage). **Vérifié.** Complété par le déploiement du portfolio en ligne sur Vercel (https://sohan-blemand.vercel.app).
 - [ ] ~~**S17 - Validation et recette :** jeux d'essais, tests d'acceptation, procès-verbal de recette.~~
   *Preuve / Contexte :* `Realisations/Stage_Mairie_Sainte_Anne/` - validations par tests lors des mises à disposition (ping, accès réseau, `php -v`, page Apache par défaut). Partiel.
 
