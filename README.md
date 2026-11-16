@@ -10,7 +10,7 @@ Une réalisation = un dossier = une fiche de situation et ses preuves.
 - **[`Trame_Fiche_Situation_Professionnelle.md`](Trame_Fiche_Situation_Professionnelle.md)** : la trame vierge, pour les réalisations à venir.
 - **`Realisations/`** : une fiche remplie par situation.
 
-Mon portfolio en ligne : **<!-- URL du portfolio à renseigner après le déploiement Vercel -->**
+Mon portfolio en ligne : **[sohan-blemand.vercel.app](https://sohan-blemand.vercel.app)**
 
 ---
 
@@ -47,7 +47,7 @@ Mon portfolio en ligne : **<!-- URL du portfolio à renseigner après le déploi
 2. ~~**B1.5 (mise à disposition d'un service)** : identifier une preuve nette.~~ **Fait** : appuyée par le stage (postes virtualisés, serveur LAMP, partage réseau sécurisé).
 3. **B1.4 (travailler en mode projet)** : KetaYaso est terminé et ne sera pas poursuivi, donc le suivi complet (Kanban ou Gantt, comptes rendus de points d'équipe) sera produit sur un **nouveau projet de 2e année**.
 4. **Reformater 2-3 tickets GLPI** en symptôme → diagnostic → résolution → documentation (renforce B1.2).
-5. **Déployer le portfolio (Vercel), renseigner l'URL** et vérifier que chaque preuve PDF est accessible en ligne. *(Prévu plus tard.)*
+5. ~~**Déployer le portfolio (Vercel), renseigner l'URL** et vérifier que chaque preuve PDF est accessible en ligne.~~ **Fait** : portfolio en ligne sur [sohan-blemand.vercel.app](https://sohan-blemand.vercel.app), preuves PDF accessibles.
 6. **Blocs 2 et 3** : approfondir avec la 2e année, notamment la cybersécurité.
 
 ---
