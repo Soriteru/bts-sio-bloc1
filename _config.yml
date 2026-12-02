@@ -1,0 +1,27 @@
+title: "Blémand Sohan - BTS SIO SLAM"
+description: "Suivi de compétences, réalisations et dossier E4 - BTS SIO option SLAM"
+theme: jekyll-theme-cayman
+lang: fr-FR
+
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+
+optional_front_matter:
+  remove_originals: true
+
+relative_links:
+  enabled: true
+  collections: false
+
+exclude:
+  - AGENTS.md
+  - Gemfile
+  - Gemfile.lock
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
